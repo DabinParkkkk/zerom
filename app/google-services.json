@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "861639190923",
+    "project_id": "zerom-4637d",
+    "storage_bucket": "zerom-4637d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:861639190923:android:cf6dfd6e00a5a4b088e78e",
+        "android_client_info": {
+          "package_name": "com.example.zerom"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUQeZS7DF-udUHRbOkHijfuXo-mF7C2Ck"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

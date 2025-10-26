@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <ImageView
+        android:id="@+id/logoImage"
+        android:layout_width="380dp"
+        android:layout_height="380dp"
+        android:layout_marginBottom="0dp"
+        android:src="@drawable/zerom_t_logo" />
+
+    <Button
+        android:id="@+id/kakaoLoginButton"
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="0dp"
+        android:background="#FEE500"
+        android:text="카카오로 로그인하기"
+        android:textColor="#000000"
+        android:textSize="20sp" />
+
+</LinearLayout>
